@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petrović & Partneri – Advokatska Kancelarija</title>
+
+  <!-- GSAP + ScrollTrigger + SplitText (free via CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-circle" id="cursorCircle"></div>
+
+  <!-- SCROLL PROGRESS -->
+  <div id="progress-bar"></div>
+
+  <!-- ───────────────── NAV ───────────────── -->
+  <nav id="navbar">
+    <div class="nav-logo">Petrović<span>&</span>Partneri</div>
+    <ul class="nav-links">
+      <li><a href="#services">Oblasti</a></li>
+      <li><a href="#law-pages-wrapper">Praksa</a></li>
+      <li><a href="#testimonials-wrapper">Klijenti</a></li>
+      <li><a href="#team">Tim</a></li>
+      <li><a href="#cta" class="nav-cta">Konsultacija</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ───────────────── HERO ───────────────── -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-emblem">
+      <div class="hero-emblem-ring"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">Osnovan 1998 · Beograd, Srbija</p>
+      <h1 class="hero-title">
+        <span class="line"><span class="line-inner">Pravda nije</span></span>
+        <span class="line"><span class="line-inner">privilegija —</span></span>
+        <span class="line"><span class="line-inner" style="color:var(--gold)">ona je pravo.</span></span>
+      </h1>
+      <p class="hero-desc">
+        Više od 25 godina branimo prava naših klijenata sa integritetom,
+        preciznošću i nepokolebljivom predanošću rezultatima.
+      </p>
+      <div class="hero-btns">
+        <a href="#cta" class="btn-primary">Besplatne Konsultacije</a>
+        <a href="#services" class="btn-outline">Naše Oblasti</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Skroluj</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ───────────────── STATS ───────────────── -->
+  <section id="stats">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number"><span class="count" data-target="2500">0</span>+</div>
+        <div class="stat-label">Uspešnih Predmeta</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span class="count" data-target="25">0</span>+</div>
+        <div class="stat-label">Godina Iskustva</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span class="count" data-target="98">0</span>%</div>
+        <div class="stat-label">Stopa Uspeha</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span class="count" data-target="12">0</span></div>
+        <div class="stat-label">Stručnih Advokata</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── SERVICES ───────────────── -->
+  <section id="services">
+    <div class="section-header">
+      <p class="section-tag">Šta Radimo</p>
+      <h2 class="section-title"><span class="s-inner">Naše Oblasti Prakse</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-num">01</span>
+        <span class="service-icon">🏢</span>
+        <h3>Privredno Pravo</h3>
+        <p>Osnivanje kompanija, ugovori, M&A transakcije i korporativno upravljanje za domaće i strane investitore.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">02</span>
+        <span class="service-icon">⚖️</span>
+        <h3>Parnično Postupanje</h3>
+        <p>Zastupanje pred sudovima svih instanci, arbitražama i medijacionim postupcima sa visokim procentom uspeha.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">03</span>
+        <span class="service-icon">🏠</span>
+        <h3>Stvarno Pravo</h3>
+        <p>Nekretnine, uknjižba, nasledstvo, eksproprijacija i rešavanje imovinsko-pravnih sporova.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">04</span>
+        <span class="service-icon">👨‍👩‍👧</span>
+        <h3>Porodično Pravo</h3>
+        <p>Razvodi, starateljstvo, alimentacija i zaštita imovinskih prava u porodičnim sporovima.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">05</span>
+        <span class="service-icon">🔒</span>
+        <h3>Krivično Pravo</h3>
+        <p>Odbrana u krivičnim postupcima, pravna pomoć osumnjičenima i okrivljenima u svim fazama postupka.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">06</span>
+        <span class="service-icon">🌐</span>
+        <h3>Međunarodno Pravo</h3>
+        <p>Prekogranični sporovi, EU pravo, strane investicije i međunarodna arbitraža.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── LAW PAGES SECTION ───────────────── -->
+  <div id="law-pages-wrapper">
+    <div id="law-pages-pin">
+      <div class="pages-container">
+        <div class="pages-side-label">Oblasti Prakse</div>
+
+        <!-- PAGE 1 -->
+        <div class="page-card" id="pg1">
+          <div class="page-number-label">01 / 04</div>
+          <div class="page-left">
+            <div class="page-area">Privredno Pravo</div>
+            <h2 class="page-title">Vaš Pouzdan Partner u Poslovnom Svetu</h2>
+            <p class="page-desc">Naša tim privrednih pravnika pruža sveobuhvatnu pravnu podršku kompanijama — od osnivanja do akvizicija, osiguravajući da svaki korak bude pravno siguran i strateški promišljen.</p>
+          </div>
+          <div class="page-right">
+            <div class="page-stat">
+              <div class="page-stat-num">340+</div>
+              <div class="page-stat-label">Korporativnih klijenata</div>
+            </div>
+            <div class="page-stat">
+              <div class="page-stat-num">€2M+</div>
+              <div class="page-stat-label">Vrednost ugovora</div>
+            </div>
+            <div class="page-stat">
+              <div class="page-stat-num">15 god</div>
+              <div class="page-stat-label">Prosečna saradnja</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="page-card" id="pg2" style="opacity:0; transform: translateX(100%) rotateY(-20deg); transform-origin: left center;">
+          <div class="page-number-label">02 / 04</div>
+          <div class="page-left">
+            <div class="page-area">Parnično Postupanje</div>
+            <h2 class="page-title">Snažna Odbrana, Dokazani Rezultati</h2>
+            <p class="page-desc">Sudska zastupanja su naš zanat. Sa visokom stopom uspeha pred svim sudskim instancama, ulazimo u svaki predmet spremi da pobijedimo.</p>
+          </div>
+          <div class="page-right">
+            <div class="page-stat">
+              <div class="page-stat-num">98%</div>
+              <div class="page-stat-label">Stopa uspeha u sporovima</div>
+            </div>
+            <div class="page-stat">
+              <div class="page-stat-num">800+</div>
+              <div class="page-stat-label">Parničnih predmeta</div>
+            </div>
+            <div class="page-stat">
+              <div class="page-stat-num">3 inst.</div>
+              <div class="page-stat-label">Svi nivoi sudova</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAGE 3 -->
+        <div class="page-card" id="pg3" style="opacity:0; transform: translateX(100%) rotateY(-20deg); transform-origin: left center;">
+          <div class="page-number-label">03 / 04</div>
+          <div class="page-left">
+            <div class="page-area">Stvarno Pravo</div>
+            <h2 class="page-title">Sigurnost Svake Transakcije Nekretnina</h2>
+            <p class="page-desc">Od kupovine prve nekretnine do kompleksnih investicionih projekata — svaki kupoprodajni ugovor, svaka uknjižba, svako nasledno rješenje prolazi kroz naše ruke.</p>
+          </div>
+          <div class="page-right">
+            <div class="page-stat">
+              <div class="page-stat-num">1200+</div>
+              <div class="page-stat-label">Nekretnina uknjiženo</div>
+            </div>
+            <div class="page-stat">
+              <div class="page-stat-num">0</div>
+              <div class="page-stat-label">Spornih uknjižbi</div>
+            </div>
+            <div class="page-stat">
+              <div class="page-stat-num">48h</div>
+              <div class="page-stat-label">Prosečno vreme obrade</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAGE 4 -->
+        <div class="page-card" id="pg4" style="opacity:0; transform: translateX(100%) rotateY(-20deg); transform-origin: left center;">
+          <div class="page-number-label">04 / 04</div>
+          <div class="page-left">
+            <div class="page-area">Krivično Pravo</div>
+            <h2 class="page-title">Vaša Sloboda, Naš Prioritet</h2>
+            <p class="page-desc">Krivičnoprovna odbrana zahteva iskustvo, brzinu i odlučnost. Naš tim krivičnih pravnika dostupan je 24/7 za hitne slučajeve i lišenje slobode.</p>
+          </div>
+          <div class="page-right">
+            <div class="page-stat">
+              <div class="page-stat-num">24/7</div>
+              <div class="page-stat-label">Dostupnost</div>
+            </div>
+            <div class="page-stat">
+              <div class="page-stat-num">400+</div>
+              <div class="page-stat-label">Uspešnih odbrana</div>
+            </div>
+            <div class="page-stat">
+              <div class="page-stat-num">1h</div>
+              <div class="page-stat-label">Vreme odgovora</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROGRESS DOTS -->
+        <div class="pages-progress">
+          <div class="pages-dot active" id="dot1"></div>
+          <div class="pages-dot" id="dot2"></div>
+          <div class="pages-dot" id="dot3"></div>
+          <div class="pages-dot" id="dot4"></div>
+        </div>
+        <div class="pages-scroll-hint">Nastavite da skrolujete</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───────────────── TESTIMONIALS ───────────────── -->
+  <div id="testimonials-wrapper">
+    <div id="testimonials-pin">
+      <div class="testi-header section-header" style="margin-bottom:50px">
+        <p class="section-tag" id="testi-tag">Klijenti Govore</p>
+        <h2 class="section-title"><span class="s-inner" id="testi-title">Šta Kažu Naši Klijenti</span></h2>
+        <div class="section-line" id="testi-line"></div>
+      </div>
+      <div style="overflow:hidden; width:100%; max-width:1400px;">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">Advokatska kancelarija Petrović & Partneri je rešila moj složeni poslovni spor za kratko vreme. Profesionalizam i posvećenost su na visokom nivou. Preporučujem svima koji traže pouzdanog pravnog zastupnika.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">MJ</div>
+              <div>
+                <div class="testi-stars" style="font-size:.75rem">★★★★★</div>
+                <div class="testi-name">Marko Jovanović</div>
+                <div class="testi-role">Direktor, TechNova d.o.o.</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Razvod je bio izuzetno stresan period, ali zahvaljujući timu iz ove kancelarije sve je prošlo mnogo lakše. Uvek dostupni, uvek profesionalni. Posebno hvala advokat Milici koja je bila uz mene korak po korak.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">AS</div>
+              <div>
+                <div class="testi-stars" style="font-size:.75rem">★★★★★</div>
+                <div class="testi-name">Ana Stanković</div>
+                <div class="testi-role">Privatni klijent</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Koristimo usluge ove kancelarije već 8 godina za sve naše korporativne potrebe. Uvek su ažurni sa promenama zakona i proaktivno nas obaveštavaju o svemu što može uticati na naše poslovanje.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">NP</div>
+              <div>
+                <div class="testi-stars" style="font-size:.75rem">★★★★★</div>
+                <div class="testi-name">Nikola Petrović</div>
+                <div class="testi-role">CFO, Balkan Invest</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Kada sam bio optužen za delo koje nisam počinio, bili su jedina kancelarija koja je odmah reagovala. Zahvaljujući njihovoj odbrani izašao sam slobodan. Zahvalnost je nemerljiva.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">DV</div>
+              <div>
+                <div class="testi-stars" style="font-size:.75rem">★★★★★</div>
+                <div class="testi-name">Dragan Vasić</div>
+                <div class="testi-role">Krivični predmet, slobodan</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Kupovina kuće izgledala je kao noćna mora zbog spornih granica. Kancelarija Petrović je sve rešila za 2 nedelje. Preciznost, brzina i rezultati — više ništa ne mogu da tražim.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">IK</div>
+              <div>
+                <div class="testi-stars" style="font-size:.75rem">★★★★★</div>
+                <div class="testi-name">IvanaKović</div>
+                <div class="testi-role">Klijent za nekretnine</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───────────────── PROCESS ───────────────── -->
+  <section id="process">
+    <div class="section-header" style="margin-bottom:80px">
+      <p class="section-tag">Kako Radimo</p>
+      <h2 class="section-title"><span class="s-inner" style="color:#fff">Naš Proces</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="process-grid">
+      <div class="process-line"><div class="process-line-fill" id="processLineFill"></div></div>
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <h3>Besplatna Konsultacija</h3>
+          <p>Prvi sastanak je uvek besplatan. Saslušamo vaš slučaj, analiziramo dokumentaciju i damo vam iskrenu ocenu pravnih mogućnosti.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <h3>Analiza i Strategija</h3>
+          <p>Razvijamo preciznu pravnu strategiju zasnovanu na judikaturi i specifičnostima vašeg slučaja. Svaki detalj je važan.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <h3>Aktivno Zastupanje</h3>
+          <p>Zastupamo vas pred sudovima, organima, u pregovorima. Uvek ste informisani o svakom koraku i napretku predmeta.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <div class="step-content">
+          <h3>Rešenje i Rezultati</h3>
+          <p>Naš cilj je uvek najpovoljniji ishod za klijenta. Po završetku predmeta, pratimo realizaciju i osiguravamo primenu rešenja.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── TEAM ───────────────── -->
+  <section id="team">
+    <div class="section-header" style="margin-bottom:80px">
+      <p class="section-tag">Naš Tim</p>
+      <h2 class="section-title"><span class="s-inner">Upoznajte Advokate</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-photo">👨‍⚖️</div>
+        <div class="team-info">
+          <h3>Aleksandar Petrović</h3>
+          <div class="team-role">Osnivač & Stariji Partner</div>
+          <p>25+ godina iskustva u privrednom i parničnom pravu. Doktorat na Pravnom Fakultetu u Beogradu.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-photo">👩‍⚖️</div>
+        <div class="team-info">
+          <h3>Milica Đorđević</h3>
+          <div class="team-role">Partner – Porodično Pravo</div>
+          <p>Specijalista za porodično pravo i zaštitu prava dece. Više od 400 uspešnih predmeta.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-photo">🧑‍⚖️</div>
+        <div class="team-info">
+          <h3>Stefan Nikolić</h3>
+          <div class="team-role">Partner – Krivično Pravo</div>
+          <p>Bivši tužilac, sada vodi krivičnopravu praksu. Dostupan 24/7 za hitne slučajeve lišenja slobode.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── CTA ───────────────── -->
+  <section id="cta">
+    <div class="cta-pattern"></div>
+    <h2 class="cta-title">Vaš Pravni Problem<br>Ima Rešenje</h2>
+    <p class="cta-desc">Zakažite besplatnu konsultaciju danas. Naš tim je spreman da sasluša vaš slučaj i predloži best pravnu strategiju.</p>
+    <div class="cta-btns">
+      <a href="tel:+38111234567" class="btn-gold">📞 Pozovite Sada</a>
+      <a href="mailto:info@petrovicpartneri.rs" class="btn-ghost">Pošaljite Email</a>
+    </div>
+  </section>
+
+  <!-- ───────────────── FOOTER ───────────────── -->
+  <footer>
+    <div>
+      <div class="footer-logo">Petrović<span>&</span>Partneri</div>
+      <p>Advokatska kancelarija sa 25 godina tradicije i pouzdanosti. Vaš pravni partner u svakom trenutku.</p>
+      <br>
+      <p>📍 Knez Mihailova 28, Beograd</p>
+      <p>📞 +381 11 234 5678</p>
+      <p>✉️ info@petrovicpartneri.rs</p>
+    </div>
+    <div>
+      <h4>Oblasti Prakse</h4>
+      <a href="#">Privredno Pravo</a>
+      <a href="#">Parnično Postupanje</a>
+      <a href="#">Stvarno Pravo</a>
+      <a href="#">Porodično Pravo</a>
+      <a href="#">Krivično Pravo</a>
+    </div>
+    <div>
+      <h4>Informacije</h4>
+      <a href="#">O Nama</a>
+      <a href="#">Tim</a>
+      <a href="#">Reference</a>
+      <a href="#">Blog</a>
+      <a href="#">Kontakt</a>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2024 Petrović & Partneri. Sva prava zadržana.</span>
+    <span>Advokatska Kancelarija · <span class="footer-gold">Beograd, Srbija</span></span>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>

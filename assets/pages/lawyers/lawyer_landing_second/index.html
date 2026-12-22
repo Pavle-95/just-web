@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advokatska Kancelarija | Pravna Zaštita i Savetovanje</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+  <a href="#hero"        onclick="closeMob()">Početna</a>
+  <a href="#about"       onclick="closeMob()">O Nama</a>
+  <a href="#services"    onclick="closeMob()">Usluge</a>
+  <a href="#reviews"     onclick="closeMob()">Recenzije</a>
+  <a href="#map-section" onclick="closeMob()">Kontakt</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">Lex<em>Iuris</em></a>
+  <ul class="nav-links">
+    <li><a href="#hero">Početna</a></li>
+    <li><a href="#about">O Nama</a></li>
+    <li><a href="#services">Usluge</a></li>
+    <li><a href="#reviews">Recenzije</a></li>
+    <li><a href="#map-section">Kontakt</a></li>
+  </ul>
+  <a href="#map-section" class="nav-cta">Zakažite Konsultaciju</a>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-tag"><div class="hero-tag-dot"></div> Advokatska Kancelarija u Srbiji</div>
+    <h1 class="hero-title">
+      <span class="line-wrap">Stručna</span>
+      <span class="line-wrap">Pravna <span class="accent">Zaštita</span></span>
+      <span class="line-wrap">Na Vaš Poziv.</span>
+    </h1>
+    <p class="hero-sub">Pružamo kompetentno pravno zastupanje i savetovanje u svim oblastima prava. Sa nama, vaša prava su uvek na prvom mestu.</p>
+    <div class="hero-btns">
+      <a href="#map-section" class="btn-blue">Zakažite Besplatno</a>
+      <a href="#services" class="btn-ghost">Naše Usluge</a>
+    </div>
+    <div class="hero-trust">
+      <div class="hero-trust-avatars">
+        <div class="avatar-sm">MJ</div>
+        <div class="avatar-sm">AP</div>
+        <div class="avatar-sm">NS</div>
+        <div class="avatar-sm">JD</div>
+      </div>
+      <div class="hero-trust-text">
+        <strong>850+ zadovoljnih klijenata</strong>
+        ★★★★★ prosečna ocena 4.9/5
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-right-inner">
+      <div class="hero-pattern"></div>
+      <div class="hero-right-content">
+        <div class="hero-stat-card">
+          <div class="stat-n"><span id="s1">0</span><sup>+</sup></div>
+          <div class="stat-l">Godina Iskustva</div>
+        </div>
+        <div class="hero-stat-card">
+          <div class="stat-n"><span id="s2">0</span><sup>+</sup></div>
+          <div class="stat-l">Uspešnih Predmeta</div>
+        </div>
+        <div class="hero-stat-card">
+          <div class="stat-n"><span id="s3">0</span><sup>%</sup></div>
+          <div class="stat-l">Stopa Uspeha</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <div class="badge-inner">
+        <div class="badge-num">20</div>
+        <div class="badge-txt">godina prakse</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS BAR -->
+<div class="logos-bar">
+  <span class="logos-label">Sarađujemo sa</span>
+  <div class="logos-items">
+    <span class="logo-item">Privredni Sud</span>
+    <span class="logo-item">Beogradska Berza</span>
+    <span class="logo-item">Ministarstvo Pravde</span>
+    <span class="logo-item">Advokatska Komora</span>
+    <span class="logo-item">Arbitražni Sud</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div id="about">
+  <div class="sec">
+    <div class="about-visual reveal-left">
+      <div class="about-main-block">
+        <i class="fas fa-balance-scale"></i>
+      </div>
+      <div class="about-float-card">
+        <div class="about-float-num">98%</div>
+        <div class="about-float-label">Stopa Uspeha</div>
+      </div>
+      <div class="about-float-card2">
+        <div class="about-fc2-icon"><i class="fas fa-award"></i></div>
+        <div>
+          <div class="about-fc2-title">Sertifikovani Advokati</div>
+          <div class="about-fc2-sub">Advokatska komora Srbije</div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <div class="tag"><div class="tag-line"></div>O Našoj Kancelariji</div>
+      <h2 class="sec-title">Posvećeni Vašim<br><em>Pravima</em> Već 20 Godina</h2>
+      <p class="sec-desc">Naša advokatska kancelarija izgrađena je na temeljima integriteta, stručnosti i bezuslovne posvećenosti klijentima. Svaki predmet tretiramo individualno, sa punom pažnjom i angažovanjem.</p>
+      <div class="about-items">
+        <div class="about-item">
+          <div class="ai-icon"><i class="fas fa-shield-alt"></i></div>
+          <div><div class="ai-title">Stroga Poverljivost</div><div class="ai-desc">Svaki detalj vašeg predmeta ostaje strogo poverlljiv. Vaše poverenje je naša obaveza.</div></div>
+        </div>
+        <div class="about-item">
+          <div class="ai-icon"><i class="fas fa-clock"></i></div>
+          <div><div class="ai-title">Dostupnost 24/7</div><div class="ai-desc">U hitnim situacijama uvek smo tu. Pravna pomoć kad god vam je potrebna.</div></div>
+        </div>
+        <div class="about-item">
+          <div class="ai-icon"><i class="fas fa-chart-line"></i></div>
+          <div><div class="ai-title">Dokazani Rezultati</div><div class="ai-desc">Preko 850 uspešno rešenih predmeta i klijenti koji se uvek vraćaju.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- SERVICES -->
+<div id="services">
+  <div class="sec">
+    <div class="services-top">
+      <div class="reveal">
+        <div class="tag"><div class="tag-line"></div>Oblasti Prava</div>
+        <h2 class="sec-title">Šta <em>Radimo</em></h2>
+      </div>
+      <p class="sec-desc reveal" style="text-align:right;max-width:300px;">Pokrivamo sve pravne oblasti sa jednakim nivoom stručnosti i posvećenosti.</p>
+    </div>
+    <div class="services-grid">
+      <div class="srv-card reveal d1">
+        <div class="srv-num">01</div>
+        <div class="srv-icon"><i class="fas fa-building"></i></div>
+        <div class="srv-title">Privredno Pravo</div>
+        <p class="srv-desc">Osnivanje preduzeća, poslovni ugovori, M&A transakcije i rešavanje privrednih sporova.</p>
+        <a href="#" class="srv-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="srv-card reveal d2">
+        <div class="srv-num">02</div>
+        <div class="srv-icon"><i class="fas fa-home"></i></div>
+        <div class="srv-title">Nekretnine</div>
+        <p class="srv-desc">Kupoprodajni ugovori, uknjižba, zakup i rešavanje imovinskopravnih sporova.</p>
+        <a href="#" class="srv-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="srv-card reveal d3">
+        <div class="srv-num">03</div>
+        <div class="srv-icon"><i class="fas fa-users"></i></div>
+        <div class="srv-title">Porodično Pravo</div>
+        <p class="srv-desc">Razvodi, starateljtvo, alimentacija i nasleđivanje uz pun empatičan pristup.</p>
+        <a href="#" class="srv-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="srv-card reveal d4">
+        <div class="srv-num">04</div>
+        <div class="srv-icon"><i class="fas fa-gavel"></i></div>
+        <div class="srv-title">Krivično Pravo</div>
+        <p class="srv-desc">Snažna odbrana u krivičnom postupku, žalbe i zaštita prava okrivljenih.</p>
+        <a href="#" class="srv-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="srv-card reveal d5">
+        <div class="srv-num">05</div>
+        <div class="srv-icon"><i class="fas fa-briefcase"></i></div>
+        <div class="srv-title">Radno Pravo</div>
+        <p class="srv-desc">Radni sporovi, ugovori o radu, zaštita od diskriminacije i kolektivna prava.</p>
+        <a href="#" class="srv-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="srv-card reveal d6">
+        <div class="srv-num">06</div>
+        <div class="srv-icon"><i class="fas fa-file-contract"></i></div>
+        <div class="srv-title">Ugovorno Pravo</div>
+        <p class="srv-desc">Izrada, analiza i pregovaranje ugovora koji štite vaše interese u svakoj situaciji.</p>
+        <a href="#" class="srv-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<div id="process">
+  <div class="sec">
+    <div class="reveal">
+      <div class="tag"><div class="tag-line"></div>Kako Radimo</div>
+      <h2 class="sec-title">Jednostavan <em>Proces</em></h2>
+    </div>
+    <div class="process-steps">
+      <div class="step-card reveal d1" data-n="01">
+        <div class="step-icon"><i class="fas fa-phone-alt"></i></div>
+        <div class="step-title">Inicijalni Kontakt</div>
+        <p class="step-desc">Kontaktirajte nas telefonom ili emailom. Prva konsultacija je besplatna i bez obaveza.</p>
+      </div>
+      <div class="step-card reveal d2" data-n="02">
+        <div class="step-icon"><i class="fas fa-search"></i></div>
+        <div class="step-title">Analiza Predmeta</div>
+        <p class="step-desc">Pažljivo analiziramo sve relevantne činjenice i pravne osnove vašeg slučaja.</p>
+      </div>
+      <div class="step-card reveal d3" data-n="03">
+        <div class="step-icon"><i class="fas fa-chess"></i></div>
+        <div class="step-title">Pravna Strategija</div>
+        <p class="step-desc">Razvijamo optimalnu strategiju zastupanja prilagođenu vašim ciljevima.</p>
+      </div>
+      <div class="step-card reveal d4" data-n="04">
+        <div class="step-icon"><i class="fas fa-trophy"></i></div>
+        <div class="step-title">Uspešan Ishod</div>
+        <p class="step-desc">Borimo se za vaša prava do kraja i obezbeđujemo najpovoljniji mogući rezultat.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- REVIEWS -->
+<div id="reviews">
+  <div class="sec">
+    <div class="reviews-top">
+      <div class="reveal">
+        <div class="tag"><div class="tag-line"></div>Recenzije Klijenata</div>
+        <h2 class="sec-title">Šta Kažu<br><em>Zadovoljni Klijenti</em></h2>
+      </div>
+      <div class="reveal" style="text-align:right;">
+        <div class="reviews-stars-row" style="justify-content:flex-end;">★★★★★</div>
+        <div class="reviews-rating">4.9</div>
+        <div class="reviews-count">Prosečna ocena od 850+ recenzija</div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="rev-card reveal d1">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"Izuzetno profesionalna usluga. Advokat je uvek bio dostupan i objasnio mi je svaki korak postupka. Predmet je rešen brže nego što sam ikad očekivao."</p>
+        <div class="rev-author">
+          <div class="rev-av">MJ</div>
+          <div><div class="rev-name">Marko Jovanović</div><div class="rev-role">Privredno pravo <span class="rev-badge"><i class="fas fa-check-circle"></i> Verifikovano</span></div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d2">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"U najtežem periodu mog života, ova kancelarija mi je pružila ne samo pravnu pomoć već i pravu ljudsku podršku. Neizmerno sam zahvalna."</p>
+        <div class="rev-author">
+          <div class="rev-av">AP</div>
+          <div><div class="rev-name">Ana Petrović</div><div class="rev-role">Porodično pravo <span class="rev-badge"><i class="fas fa-check-circle"></i> Verifikovano</span></div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d3">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"Odlično zastupanje u privrednom sporu. Sačuvali su moju firmu i zaštitili sva moja prava. Toplo preporučujem svim privrednicima."</p>
+        <div class="rev-author">
+          <div class="rev-av">NS</div>
+          <div><div class="rev-name">Nikola Simić</div><div class="rev-role">CEO, Tech Firma <span class="rev-badge"><i class="fas fa-check-circle"></i> Verifikovano</span></div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d4">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"Kupovina nekretnine je prošla bez ijednog problema. Sve je bilo transparentno, brzo i pouzdano. Apsolutno profesionalan tim."</p>
+        <div class="rev-author">
+          <div class="rev-av">JD</div>
+          <div><div class="rev-name">Jelena Đorđević</div><div class="rev-role">Nekretnine <span class="rev-badge"><i class="fas fa-check-circle"></i> Verifikovano</span></div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d5">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"Zastupali su me u radnom sporu i pobedili smo. Komunikacija je bila savršena – uvek sam bio u toku sa svime. Preporučujem svima!"</p>
+        <div class="rev-author">
+          <div class="rev-av">VM</div>
+          <div><div class="rev-name">Vladimir Milošević</div><div class="rev-role">Radno pravo <span class="rev-badge"><i class="fas fa-check-circle"></i> Verifikovano</span></div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d6">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"Profesionalnost, brzina i uspeh. Ova advokatska kancelarija nadmašila je sva moja očekivanja. Svaka preporuka je zaslužena."</p>
+        <div class="rev-author">
+          <div class="rev-av">SM</div>
+          <div><div class="rev-name">Sofija Marinković</div><div class="rev-role">Krivično pravo <span class="rev-badge"><i class="fas fa-check-circle"></i> Verifikovano</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- MAP -->
+<div id="map-section">
+  <div class="sec">
+    <div style="margin-bottom:56px;" class="reveal">
+      <div class="tag"><div class="tag-line"></div>Lokacija & Kontakt</div>
+      <h2 class="sec-title">Pronađite <em>Nas</em></h2>
+    </div>
+    <div class="map-wrapper">
+      <div class="reveal-left">
+        <iframe class="map-frame"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2830.5!2d20.4489!3d44.8178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a7aa3a3c3f5c5%3A0x1!2zQmVvZ3JhZA!5e0!3m2!1ssr!2srs!4v1"
+          allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <div class="reveal-right">
+        <div class="map-contact-title">Informacije za Kontakt</div>
+        <ul class="cinfo-list">
+          <li class="cinfo-item">
+            <div class="cinfo-ico"><i class="fas fa-map-marker-alt"></i></div>
+            <div><div class="cinfo-label">Adresa</div><div class="cinfo-val">Knez Mihailova 42, 11000 Beograd</div></div>
+          </li>
+          <li class="cinfo-item">
+            <div class="cinfo-ico"><i class="fas fa-phone"></i></div>
+            <div><div class="cinfo-label">Telefon</div><div class="cinfo-val">+381 11 123 4567</div></div>
+          </li>
+          <li class="cinfo-item">
+            <div class="cinfo-ico"><i class="fas fa-envelope"></i></div>
+            <div><div class="cinfo-label">Email</div><div class="cinfo-val">office@lexiuris.rs</div></div>
+          </li>
+        </ul>
+        <div class="hours-box">
+          <div class="hours-title"><i class="fas fa-clock"></i> Radno Vreme</div>
+          <div class="hrow"><strong>Ponedeljak – Petak</strong><span>09:00 – 18:00</span></div>
+          <div class="hrow"><strong>Subota</strong><span>09:00 – 14:00</span></div>
+          <div class="hrow"><strong>Nedelja</strong><span style="color:#ef4444;">Zatvoreno</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-band reveal">
+  <h2>Potrebna Vam je Pravna Pomoć?</h2>
+  <p>Zakažite besplatnu prvu konsultaciju. Bez obaveza – samo rešenja.</p>
+  <a href="tel:+38111234567" class="btn-white">
+    <i class="fas fa-phone" style="margin-right:8px;"></i>Pozovite Odmah
+  </a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <div>
+      <span class="footer-logo">Lex<em>Iuris</em></span>
+      <p class="footer-tagline">Vaša prava su naša obaveza. Posvećeni smo pružanju vrhunske pravne zaštite sa integritetom i stručnošću.</p>
+      <div class="social-row">
+        <a href="#" class="soc-btn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="soc-btn"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Usluge</h4>
+      <ul class="footer-links">
+        <li><a href="#services">Privredno Pravo</a></li>
+        <li><a href="#services">Nekretnine</a></li>
+        <li><a href="#services">Porodično Pravo</a></li>
+        <li><a href="#services">Krivično Pravo</a></li>
+        <li><a href="#services">Radno Pravo</a></li>
+        <li><a href="#services">Ugovorno Pravo</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kompanija</h4>
+      <ul class="footer-links">
+        <li><a href="#about">O Nama</a></li>
+        <li><a href="#reviews">Recenzije</a></li>
+        <li><a href="#map-section">Kontakt</a></li>
+        <li><a href="#">Tim Advokata</a></li>
+        <li><a href="#">Blog & Vesti</a></li>
+        <li><a href="#">Karijera</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Pravne Info</h4>
+      <ul class="footer-links">
+        <li><a href="#">Politika Privatnosti</a></li>
+        <li><a href="#">Uslovi Korišćenja</a></li>
+        <li><a href="#">Izjava o Odricanju</a></li>
+        <li><a href="#">GDPR Usklađenost</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 LexIuris Advokatska Kancelarija. Sva prava zadržana.</p>
+    <p>Registrovana pri Advokatskoj Komori Srbije</p>
+  </div>
+  <script src="main.js"></script>
+</footer>
+</body>
+</html>
